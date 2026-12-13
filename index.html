@@ -52,6 +52,11 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6.4vw,4.6re
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn:hover{transform:translateY(-1px)}
 
+/* avatar */
+.intro{display:flex;align-items:center;flex-wrap:wrap;gap:18px 24px;margin-bottom:28px}
+.intro .switch{margin-bottom:0}
+.avatar{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:4px solid var(--accent);background:var(--soft);box-shadow:0 10px 30px -12px rgba(36,87,245,.55)}
+@media(max-width:480px){.avatar{width:84px;height:84px}}
 /* impact */
 .stat{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px;margin-bottom:34px}
 .stat .num{font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,10vw,6.5rem);line-height:1;letter-spacing:-.03em;color:var(--accent)}
@@ -115,9 +120,12 @@ small{color:var(--muted)}
 
   <main id="top">
     <div class="hero">
-      <div class="switch" role="group" aria-label="Choose what to see">
-        <button type="button" data-mode="lead" aria-pressed="true">I lead teams</button>
-        <button type="button" data-mode="build" aria-pressed="false">I build apps</button>
+      <div class="intro">
+        <img class="avatar" src="avatar.jpg" width="104" height="104" alt="Portrait of Saad Ghulam Rasool">
+        <div class="switch" role="group" aria-label="Choose what to see">
+          <button type="button" data-mode="lead" aria-pressed="true">I lead teams</button>
+          <button type="button" data-mode="build" aria-pressed="false">I build apps</button>
+        </div>
       </div>
       <h1 id="headline">I run lead generation teams that fill client pipelines.</h1>
       <p class="lede" id="lede" aria-live="polite"></p>
